@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="rules.css">
+    <title>Rules & Regulations</title>
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <button class="hamburger" id="hamBtn">
+            ☰
+        </button>
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#">Notice Board</a>
+            <a href="#">Complaint Box</a>
+            <a href="#">Maintenance</a>
+            <a href="#">Events</a>
+            <a href="services.html">Services</a>
+            <a href="rules.html">Rules</a>
+        </nav>
+
+        <div class="profile">
+            <img src="bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="#">Notice Board</a>
+        <a href="#">Complaint Box</a>
+        <a href="#">Maintenance</a>
+        <a href="#">Events</a>
+        <a href="services.html">Services</a>
+        <a href="rules.html">Rules</a>
+    </div>
+
+    <!-- RULES SECTION -->
+    <section class="rules-section">
+        <div class="rules-card">
+            <h1>Rules & Regulations</h1>
+            <p>Rules should be followedto maintain the peace and harmony in the society.</p>
+
+            <div class="actual-rules">
+                <div class="parking">
+                    <b><p>Parking</p></b>
+                    <p>1. Parking is for society members only.</p>
+                    <p>2.</p>
+                    <p>3.</p>
+                </div>
+                <div class="clean">
+                        <b><p>Cleanliness</p></b>
+                        <p>1. Parking is for society members only.</p>
+                        <p>2.</p>
+                        <p>3.</p>
+                </div>
+
+                <div class="electricity">
+                    <b><p>Parking</p></b>
+                    <p>1. Parking is for society members only.</p>
+                    <p>2.</p>
+                    <p>3.</p>
+                </div>
+            </div>
+    </section>
+
+    <script>
+        // MOBILE SIDEBAR TOGGLE
+        const hamBtn = document.getElementById("hamBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        hamBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-active");
+        });
+    </script>
+
+</body>
+</html>

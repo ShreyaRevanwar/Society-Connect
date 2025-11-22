@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Connect</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <!-- HAMBURGER -->
+        <button title="sidebar" class="hamburger" id="hamBtn">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <!-- NAV LINKS (Desktop) -->
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="#">Notice Board</a>
+            <a href="#">Complaint Box</a>
+            <a href="#">Maintenance</a>
+            <a href="#">Events</a>
+            <a href="services.html">Services</a>
+            <a href="rules.html">Rules</a>
+        </nav>
+
+        <!-- PROFILE (Desktop) -->
+        <div class="profile">
+            <img src="bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="#">Notice Board</a>
+        <a href="complaint_form.html">Complaint Box</a>
+        <a href="#">Maintenance</a>
+        <a href="#">Events</a>
+        <a href="services.html">Services</a>
+        <a href="rules.html">Rules</a>
+    </div>
+
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <h1>Welcome to Your Society</h1>
+        <p>Stay connected with all notices, events, and services in one place.</p>
+
+        <div class="img-gallery">
+            <img src="img1.jpg" alt="">
+            <img src="grp.jpg" alt="">
+            <img src="img1.jpg" alt="">
+        </div>
+    </section>
+
+    <!-- BUTTONS -->
+    <div class="buttons">
+        <button class="reg_btn"><a href="registration.html">Register</a></button>
+        <button class="login_btn"><a href="login.html">Login</a></button>
+    </div>
+
+    <!-- SIDEBAR SCRIPT -->
+    <script>
+        const hamBtn = document.getElementById("hamBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        hamBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-active");
+        });
+    </script>
+
+    <!-- FOOTER -->
+    <footer class="bottom">
+        <div class="footer-content">
+            <p class="name">ABC Society</p>
+            <p>Contact: 12xxxxxxxx / xxxxxxxx99</p>
+
+            <div class="social-icons">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-twitter"></i></a>
+                <a href="#"><i class="fab fa-facebook"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+            </div>
+        </div>
+    </footer>
+
+</body>
+</html>

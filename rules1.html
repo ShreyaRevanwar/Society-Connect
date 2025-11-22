@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Management - Society Connect</title>
+
+    <link rel="stylesheet" href="rules1.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</head>
+  
+<body>
+
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <!-- <button title="sidebar" class="hamburger" id="hamBtn">
+            <i data-lucide="menu"></i>
+        </button> -->
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="notice.html">Notice Board</a>
+            <a href="complaint_form.html">Complaint Box</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="events.html">Events</a>
+            <a href="services.html">Services</a>
+            <a  class ="active" href="rules1.html">Rules</a>
+        </nav>
+
+        <div class="profile">
+            <img src="bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+<!-- PAGE HEADER -->
+<section class="rules-hero">
+    <h1>Rules & Regulations</h1>
+    <h3>These rules should be followed to maintain peace and harmony in the society.</h3>
+</section>
+
+<!-- RULES CARDS -->
+<section class="rules-grid">
+
+    <!-- Parking Rules -->
+    <div class="rule-card" data-target="modal-parking">
+        <i data-lucide="car" class="rule-icon"></i>
+        <h3>Parking & Vehicle Management</h3>
+    </div>
+
+    <!-- Rental Rules -->
+    <div class="rule-card" data-target="modal-rental">
+        <i data-lucide="file-text" class="rule-icon"></i>
+        <h3>Rental & Tenants</h3>
+    </div>
+
+    <!-- Noise -->
+    <div class="rule-card" data-target="modal-noise">
+        <i data-lucide="volume-2" class="rule-icon"></i>
+        <h3>Noise & Community Behaviour</h3>
+    </div>
+
+    <!-- Waste -->
+    <div class="rule-card" data-target="modal-waste">
+        <i data-lucide="trash-2" class="rule-icon"></i>
+        <h3>Waste Management</h3>
+    </div>
+
+    <!-- Facilities -->
+    <div class="rule-card" data-target="modal-facility">
+        <i data-lucide="building-2" class="rule-icon"></i>
+        <h3>Facilities Usage</h3>
+    </div>
+
+    <!-- Security -->
+    <div class="rule-card" data-target="modal-security">
+        <i data-lucide="shield" class="rule-icon"></i>
+        <h3>Security & Visitors</h3>
+    </div>
+
+</section>
+
+<!-- MODALS -->
+
+<!-- Parking -->
+<div class="modal" id="modal-parking">
+    <div class="modal-content">
+        <h2>Parking & Vehicle Management</h2>
+        <ul>
+            <li>Only registered vehicles are allowed.</li>
+            <li>No parking in fire lanes or emergency zones.</li>
+            <li>Guest vehicles must be parked in visitor areas.</li>
+            <li>Residents must not block driveways or entrances.</li>
+            <li>Speed limit inside society: 10 km/hr.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- Rental -->
+<div class="modal" id="modal-rental">
+    <div class="modal-content">
+        <h2>Rental & Tenants</h2>
+        <ul>
+            <li>Tenants must submit rental agreement to the office.</li>
+            <li>Police verification is mandatory before move-in.</li>
+            <li>Owners are responsible for tenant conduct.</li>
+            <li>Subletting without permission is strictly prohibited.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- Noise -->
+<div class="modal" id="modal-noise">
+    <div class="modal-content">
+        <h2>Noise & Community Behaviour</h2>
+        <ul>
+            <li>No loud music after 10 PM.</li>
+            <li>Renovation noise allowed only between 10 AM – 6 PM.</li>
+            <li>Respect neighbours in common areas.</li>
+            <li>Avoid shouting or gatherings late at night.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- Waste -->
+<div class="modal" id="modal-waste">
+    <div class="modal-content">
+        <h2>Waste Management</h2>
+        <ul>
+            <li>Segregate waste into Dry / Wet / Hazardous.</li>
+            <li>Dispose garbage only during designated timings.</li>
+            <li>Do not litter common areas.</li>
+            <li>Use compost bins responsibly.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- Facility -->
+<div class="modal" id="modal-facility">
+    <div class="modal-content">
+        <h2>Facilities Usage</h2>
+        <ul>
+            <li>Gym timings: 6 AM – 10 PM.</li>
+            <li>Clubhouse booking must be done 24 hours before.</b li>
+            <li>Swimming pool rules must be strictly followed.</li>
+            <li>Children must be supervised at all times.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- Security -->
+<div class="modal" id="modal-security">
+    <div class="modal-content">
+        <h2>Security & Visitors</h2>
+        <ul>
+            <li>All visitors must register at the gate.</li>
+            <li>Delivery agents are restricted to lobby area.</li>
+            <li>Late-night visitors require prior approval.</li>
+            <li>Residents must carry ID when requested.</li>
+        </ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<!-- JS -->
+<script>
+    // Sidebar Toggle
+    const hamBtn = document.getElementById("hamBtn");
+    const sidebar = document.getElementById("sidebar");
+
+    hamBtn.addEventListener("click", () => {
+        sidebar.classList.toggle("sidebar-active");
+    });
+
+    // Modal system
+    const cards = document.querySelectorAll(".rule-card");
+    const modals = document.querySelectorAll(".modal");
+    const closeBtns = document.querySelectorAll(".close-btn");
+
+    cards.forEach(card => {
+        card.addEventListener("click", () => {
+            const target = card.getAttribute("data-target");
+            document.getElementById(target).classList.add("show");
+        });
+    });
+
+    closeBtns.forEach(btn => {
+        btn.addEventListener("click", () => {
+            btn.closest(".modal").classList.remove("show");
+        });
+    });
+
+    // Close modal if clicked outside content
+    modals.forEach(modal => {
+        modal.addEventListener("click", (e) => {
+            if (e.target === modal) {
+                modal.classList.remove("show");
+            }
+        });
+    });
+</script>
+
+</body>
+</html>

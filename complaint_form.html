@@ -1,0 +1,157 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Complaint Management - Society Connect</title>
+
+    <link rel="stylesheet" href="complaint_form.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</head>
+  
+<body>
+
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <!-- <button title="sidebar" class="hamburger" id="hamBtn">
+            <i data-lucide="menu"></i>
+        </button> -->
+
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="notice.html">Notice Board</a>
+            <a class="active" href="complaint_form.html">Complaint Box</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="events.html">Events</a>
+            <a href="services.html">Services</a>
+            <a href="rules.html">Rules</a>
+        </nav>
+
+        <div class="profile">
+            <img src="bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR
+    <div class="mobile-sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="notice.html">Notice Board</a>
+        <a class="active" href="complaints.html">Complaint Box</a>
+        <a href="maintenance.html">Maintenance</a>
+        <a href="events.html">Events</a>
+        <a href="services.html">Services</a>
+        <a href="rules.html">Rules</a>
+    </div> -->
+
+  <!-- Tracking Section -->
+    <section class="tracking-section">
+        <h2>Your Complaint Status</h2>
+        <p class="subtitle">Track complaints you have submitted.</p>
+
+    <div class="filter-tabs">
+    <button class="tab-btn active" data-filter="all">All Complaints</button>
+    <button class="tab-btn" data-filter="pending">Pending</button>
+    <button class="tab-btn" data-filter="progress">In Progress</button>
+    <button class="tab-btn" data-filter="resolved">Resolved</button>
+    </div>
+
+        <div class="tracking-card">
+            <h3>Complaint #SC1021</h3>
+            <p><b>Category:</b> Electricity Issue</p>
+            <p><b>Location:</b> Building B · 3rd Floor</p>
+
+            <div class="status-box status-pending">
+                <i data-lucide="clock"></i>
+                Pending
+            </div>
+        </div>
+
+        <div class="tracking-card">
+            <h3>Complaint #SC1022</h3>
+            <p><b>Category:</b> Water Supply Issue</p>
+            <p><b>Location:</b> Tower A · Ground Floor</p>
+
+            <div class="status-box status-progress">
+                <i data-lucide="loader"></i>
+                In Progress
+            </div>
+        </div>
+
+        <div class="tracking-card">
+            <h3>Complaint #SC1023</h3>
+            <p><b>Category:</b> Plumber</p>
+            <p><b>Location:</b> Building C · 1st Floor</p>
+
+            <div class="status-box status-resolved">
+                <i data-lucide="check-circle"></i>
+                Resolved
+            </div>
+        </div>
+
+        <div class="add-complaint-container">
+        <a href="#FORM">
+            <button class="add-complaint-btn">
+                Register New Complaint
+            </button>
+        </a>
+        </div>
+    </section>
+
+<!-- COMPLAINT FORM -->
+<section id="FORM" class="complaint-section">
+    <h2>Register Your Complaint</h2>
+    <p class="subtitle">Please describe the issue clearly so we can resolve it quickly.</p>
+
+    <div class="complaint-form-container">
+
+        <!-- CATEGORY -->
+        <label>Complaint Category</label>
+        <select id="category">
+            <option value="" disabled selected>Select Category</option>
+            <option>Electricity Issue</option>
+            <option>Water Supply Issue</option>
+            <option>Plumber Required</option>
+            <option>Lift Problem</option>
+            <option>Parking Issue</option>
+            <option>Security Issue</option>
+            <option>Other</option>
+        </select>
+
+        <!-- DESCRIPTION -->
+        <label>Description of the Problem</label>
+        <textarea id="description" placeholder="Describe the issue here..."></textarea>
+
+        <!-- FILE UPLOAD -->
+        <label>Upload Photo or Video (optional)</label>
+        <input type="file" id="fileUpload" accept="image/*,video/*">
+
+        <!-- LOCATION -->
+        <label>Location of the Issue</label>
+        <input type="text" id="location" placeholder="Example: Building E, 2nd Floor, Near Lift">
+
+        <!-- SUBMIT -->
+        <button class="submit-btn">Submit Complaint</button>
+
+    </div>
+</section>
+
+    <!-- SIDEBAR SCRIPT -->
+    <script>
+        const hamBtn = document.getElementById("hamBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        hamBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-active");
+        });
+    </script>
+
+</body>
+</html>
