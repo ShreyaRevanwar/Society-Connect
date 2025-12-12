@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Maintenance</title>
+
+    <link rel="stylesheet" href="notice.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</head>
+
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <!-- HAMBURGER -->
+        <button title="sidebar" class="hamburger" id="hamBtn">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <!-- NAV LINKS (Desktop) -->
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="notice.html" class="active">Notice Board</a>
+            <a href="complaint_form.html">Complaint Box</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="#">Events</a>
+            <a href="services.html">Services</a>
+            <a href="rules1.html">Rules</a>
+        </nav>
+
+        <!-- PROFILE (Desktop) -->
+        <div class="profile">
+            <img src="images/bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="notice.html" class="active">Notice Board</a>
+        <a href="complaint_form.html">Complaint Box</a>
+        <a href="maintenance.html" class="active">Maintenance</a>
+        <a href="#">Events</a>
+        <a href="services.html">Services</a>
+        <a href="rules1.html">Rules</a>
+    </div>
+
+    <!--TOP-BAR -->
+    <div class="top">
+        <h2>Your Complaint Status</h2>
+        <p class="subtitle">Track complaints you have submitted.</p>
+    </div>
+    <div class="notice-topbar">
+        <!-- Search Bar -->
+        <div class="search-box">
+            <input type="text" id="searchInput" placeholder="Search notices...">
+            <button><i>🔍</i></button>
+        </div>
+
+        <!-- Filter Buttons -->
+        <div class="filters">
+            <button class="filter-btn active" data-filter="all">All</button>
+            <button class="filter-btn" data-filter="urgent">Urgent</button>
+            <button class="filter-btn" data-filter="event">Events</button>
+            <button class="filter-btn" data-filter="general">General</button>
+            <button class="filter-btn" data-filter="maintenance">Maintenance</button>
+        </div>
+    </div>
+
+    <div class="notice-board-cards">
+        <!-- NOTICE BOARD -->
+        <div class="notice-card urgent">
+            <div class="icon">🚨</div>
+            <div class="content">
+                <h3>Water Supply Cut</h3>
+                <p class="date">12 Dec 2025</p>
+                <p class="desc">Water supply will be off from 10 AM to 2 PM due to maintenance work.</p>
+            </div>
+        </div>
+
+        <div class="notice-card event">
+            <div class="icon">🎉</div>
+            <div class="content">
+                <h3>Festival Celebration</h3>
+                <p class="date">15 Dec 2025</p>
+                <p class="desc">Join us at the community hall for cultural programs and snacks.</p>
+            </div>
+        </div>
+
+        <div class="notice-card general">
+            <div class="icon">⚒️</div>
+            <div class="content">
+                <h3>Gym Maintenance</h3>
+                <p class="date">13 Dec 2025</p>
+                <p class="desc">Gym will remain closed for equipment servicing.</p>
+            </div>
+        </div>
+
+        <div class="notice-card urgent">
+            <div class="icon">🚨</div>
+            <div class="content">
+                <h3>Water Supply Cut</h3>
+                <p class="date">12 Dec 2025</p>
+                <p class="desc">Water supply will be off from 10 AM to 2 PM due to maintenance work.</p>
+            </div>
+        </div>
+
+        <div class="notice-card event">
+            <div class="icon">🎉</div>
+            <div class="content">
+                <h3>Festival Celebration</h3>
+                <p class="date">15 Dec 2025</p>
+                <p class="desc">Join us at the community hall for cultural programs and snacks.</p>
+            </div>
+        </div>
+
+        <div class="notice-card event">
+            <div class="icon">🎉</div>
+            <div class="content">
+                <h3>Festival Celebration</h3>
+                <p class="date">15 Dec 2025</p>
+                <p class="desc">Join us at the community hall for cultural programs and snacks.</p>
+            </div>
+        </div>
+
+        <div class="notice-card general">
+            <div class="icon">⚒️</div>
+            <div class="content">
+                <h3>Gym Maintenance</h3>
+                <p class="date">13 Dec 2025</p>
+                <p class="desc">Gym will remain closed for equipment servicing.</p>
+            </div>
+        </div>
+    </div>
+
+   
+
+    <!-- SIDEBAR SCRIPT -->
+    <script>
+        const hamBtn = document.getElementById("hamBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        hamBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-active");
+        });
+    </script>
+
+
+
+</body>
+</html>

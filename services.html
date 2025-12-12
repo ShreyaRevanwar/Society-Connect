@@ -1,27 +1,131 @@
 <!DOCTYPE html>
-<html>
-    <head>
-        <title>lesson 9 exe</title>
-        <link rel="stylesheet" href="services.css">
-    </head>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Society Connect</title>
+
+    <link rel="stylesheet" href="services.css">
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <script>
+        document.addEventListener("DOMContentLoaded", () => {
+            lucide.createIcons();
+        });
+    </script>
+</head>
     <body>
-        <div class="cards">
-            <div class="pro1">
-                <img src="login.jpg" alt="mr. cat">
-                <p style="font-weight: bold;">Plumber</p>
-                <button class="frnd">Contact</button>
+        
+        <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">Society Connect</div>
+
+        <!-- HAMBURGER -->
+        <button title="sidebar" class="hamburger" id="hamBtn">
+            <i data-lucide="menu"></i>
+        </button>
+
+        <!-- NAV LINKS (Desktop) -->
+        <nav class="nav-links" id="navLinks">
+            <a href="index.html">Home</a>
+            <a href="notice.html">Notice Board</a>
+            <a href="complaint_form.html">Complaint Box</a>
+            <a href="maintenance.html">Maintenance</a>
+            <a href="#">Events</a>
+            <a href="services.html" class="active">Services</a>
+            <a href="rules1.html">Rules</a>
+        </nav>
+
+        <!-- PROFILE (Desktop) -->
+        <div class="profile">
+            <img src="images/bg.jpeg" alt="Profile">
+            <a href="#">Logout</a>
+        </div>
+    </header>
+
+    <!-- MOBILE SIDEBAR -->
+    <div class="mobile-sidebar" id="sidebar">
+        <a href="index.html">Home</a>
+        <a href="notice.html">Notice Board</a>
+        <a href="complaint_form.html">Complaint Box</a>
+        <a href="maintenance.html">Maintenance</a>
+        <a href="#">Events</a>
+        <a href="services.html" class="active">Services</a>
+        <a href="rules1.html">Rules</a>
+    </div>
+
+    <!-- SIDEBAR SCRIPT -->
+    <script>
+        const hamBtn = document.getElementById("hamBtn");
+        const sidebar = document.getElementById("sidebar");
+
+        hamBtn.addEventListener("click", () => {
+            sidebar.classList.toggle("sidebar-active");
+        });
+    </script>
+
+    <section class="services-section">
+        <h1 class="section-title">Society Services</h1>
+
+        <div class="services-container">
+
+            <!-- Card 1 -->
+            <div class="service-card">
+                <img src="images/img1.jpg" alt="Plumber">
+                <h3>Plumber</h3>
+                <button>Contact</button>
             </div>
-            <div class="pro2">
-                <img src="img1.jpg" alt="Mimi">
-                <p style="font-weight: bold;">Electrician</p>
-                <button class="frnd">Contact</button>
+
+            <!-- Card 2 -->
+            <div class="service-card">
+                <img src="images/img3.jpg" alt="Electrician">
+                <h3>Electrician</h3>
+                <button>Contact</button>
             </div>
-            <div class="pro3">
-                <img src="img3.jpg" alt="rex">
-                <p style="font-weight: bold;">Head</p>
-                <button class="frnd">Contact</button>
+
+            <!-- Card 3 -->
+            <div class="service-card">
+                <img src="images/grp.jpg" alt="Society Head">
+                <h3>Service</h3>
+                <button>Contact</button>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="service-card">
+                <img src="images/img3.jpg" alt="Security">
+                <h3>Service</h3>
+                <button>Contact</button>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="service-card">
+                <img src="images/login.jpg" alt="Security">
+                <h3>Service</h3>
+                <button>Contact</button>
+            </div>
+
+            <!-- Card 6 -->
+            <div class="service-card">
+                <img src="images/img3.jpg" alt="Security">
+                <h3>Service</h3>
+                <button>Contact</button>
+            </div>
+
+            <!-- Card 7 -->
+            <div class="service-card">
+                <img src="images/img3.jpg" alt="Security">
+                <h3>Service</h3>
+                <button>Contact</button>
+            </div>
+
+            <!-- Card 8 -->
+            <div class="service-card">
+                <img src="images/login.jpg" alt="Security">
+                <h3>Service</h3>
+                <button>Contact</button>
             </div>
         </div>
+</section>
 
     </body>
 </html>
