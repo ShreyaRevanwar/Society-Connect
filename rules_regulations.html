@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Rules & Regulations | Society Connect</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Lucide Icons -->
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <link rel="stylesheet" href="rules_regulations.css">
+</head>
+<body>
+
+<!-- HEADER -->
+<section class="rules-hero">
+    <h1>Rules & Regulations</h1>
+    <p>Please follow these rules to maintain peace and harmony in the society.</p>
+</section>
+
+<!-- MAIN CONTAINER -->
+<section class="rules-container">
+    <div class="rules-grid">
+
+        <div class="rule-card" data-rule="parking">
+            <i data-lucide="car"></i>
+            <h3>Parking & Vehicle</h3>
+        </div>
+
+        <div class="rule-card" data-rule="rental">
+            <i data-lucide="file-text"></i>
+            <h3>Rental & Tenants</h3>
+        </div>
+
+        <div class="rule-card" data-rule="noise">
+            <i data-lucide="volume-2"></i>
+            <h3>Noise & Behaviour</h3>
+        </div>
+
+        <div class="rule-card" data-rule="waste">
+            <i data-lucide="trash-2"></i>
+            <h3>Waste Management</h3>
+        </div>
+
+        <div class="rule-card" data-rule="facility">
+            <i data-lucide="building-2"></i>
+            <h3>Facilities Usage</h3>
+        </div>
+
+        <div class="rule-card" data-rule="security">
+            <i data-lucide="shield"></i>
+            <h3>Security & Visitors</h3>
+        </div>
+
+        <div class="rule-card" data-rule="fire">
+            <i data-lucide="flame"></i>
+            <h3>Fire Safety</h3>
+        </div>
+
+        <div class="rule-card" data-rule="pets">
+            <i data-lucide="paw-print"></i>
+            <h3>Pets Policy</h3>
+        </div>
+
+    </div>
+</section>
+
+<!-- MODAL -->
+<div class="modal" id="rulesModal">
+    <div class="modal-content">
+        <h2 id="modalTitle"></h2>
+        <ul id="modalList"></ul>
+        <button class="close-btn">Close</button>
+    </div>
+</div>
+
+<script src="rules-data.js"></script>
+<script>
+    lucide.createIcons();
+</script>
+
+</body>
+</html>
